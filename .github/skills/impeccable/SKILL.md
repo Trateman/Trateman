@@ -16,3 +16,6 @@ description: 'impeccable Use when relevant to Vincent design, UI/UX, web, motion
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp text, simple solid background, avatar where social, no overflow, QA before delivery, no invented clients/metrics, no em dashes in replies.
+
+## Maxinspo-verified 2026-12-25
+- pbakaus/impeccable (impeccable.style) reappeared in the maxinspo anti-AI-slop 10 list; verified against this existing skill on 2026-12-25, not duplicated. Governance: step 2, ONE primary taste skill (Impeccable OR Taste OR Hallmark, never stack all). See anti_ai_slop_resources.

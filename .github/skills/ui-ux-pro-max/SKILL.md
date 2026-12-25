@@ -29,3 +29,6 @@ description: 'ui ux pro max Use when relevant to Vincent design, UI/UX, web, mot
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp text, simple solid background, avatar where social, no overflow, QA before delivery, no invented clients/metrics, no em dashes in replies.
+
+## Maxinspo-verified 2026-12-25
+- nextlevelbuilder/ui-ux-pro-max-skill (uupm.cc) reappeared in the maxinspo anti-AI-slop 10 list; verified against this existing skill on 2026-12-25, not duplicated. Governance: step 3, system/palette/type under the chosen primary taste skill. See anti_ai_slop_resources.

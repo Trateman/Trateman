@@ -25,3 +25,6 @@ Realistic, world-class, human touch, sharp text, simple solid background, avatar
 
 ## Bookmark-verified 2026-12-25
 - emilkowalski/sonner was bookmarked and indexed in ui_component_libraries on 2026-12-25; use this skill for Emil Kowalski design-engineering/animation judgement alongside it.
+
+## Maxinspo-verified 2026-12-25
+- emilkowalski/skills (catalogued at aiforui.dev/skills) reappeared in the maxinspo anti-AI-slop 10 list; verified against this existing skill on 2026-12-25, not duplicated. Governance: step 6, motion only. See anti_ai_slop_resources.

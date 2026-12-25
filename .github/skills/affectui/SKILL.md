@@ -18,3 +18,6 @@ Realistic, world-class, human touch, sharp text, simple solid background, avatar
 
 ## Bookmark-verified 2026-12-25
 - affectui.com reappeared in Vincent's X bookmarks; verified against this existing skill on 2026-12-25, not duplicated. See also design_resource_sites.
+
+## Maxinspo-verified 2026-12-25
+- flohoeller/affectui (affectui.com) reappeared in the maxinspo anti-AI-slop 10 list; verified against this existing skill on 2026-12-25, not duplicated. Governance: step 4, AI-product patterns only. See anti_ai_slop_resources.
