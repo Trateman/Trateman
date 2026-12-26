@@ -23,7 +23,7 @@ Sound list, reference mood, edit timeline.
 Original SFX files plus usage log.
 
 ## Limits
-Synthesized sounds suit UI/motion work; realistic foley still needs recorded or licensed audio.
+Catalogue of 922 designs, CPU-only. Optional Gemini critique needs own GEMINI_API_KEY (secure route, approval). Bundled recordings credited per item in CREDITS.md; check terms before reuse. Synthesized sounds suit UI/motion work; realistic foley still needs recorded or licensed audio.
 
 ## Safety
 Original synthesized audio only; do not imitate trademarked sounds or another brand's audio logo.

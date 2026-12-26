@@ -23,13 +23,13 @@ Icon list, style rules, sizes, brand colours.
 Consistent icon set (SVG) with licence log.
 
 ## Limits
-Repo licence was not stated in the README viewed, and free-source icons carry mixed licences; per-icon verification is mandatory before client use.
+Repo is MIT; free-source icons still carry mixed licences, so per-icon verification is mandatory before client use.
 
 ## Safety
 Never use icons with unclear licence in client/commercial work. Preserve attribution where required; no premium icon packs copied.
 
 ## Licence and source
-- Source: https://github.com/Jaksenc/icon-design (not stated in README viewed; verify). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/Jaksenc/icon-design (MIT, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

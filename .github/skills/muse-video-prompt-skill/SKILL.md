@@ -23,13 +23,13 @@ Video concept, brand assets/rules, platform and duration.
 Shot list plus copy-ready prompts and QA checklist.
 
 ## Limits
-Generation itself needs external models/accounts and may cost money; prompt quality does not guarantee usable output.
+Generation uses Muse Video generation access; external models/accounts may also be involved and may cost money; prompt quality does not guarantee usable output.
 
 ## Safety
 No account creation or spend without approval. No prompts imitating a real person's likeness or a living artist's style for client work; original concepts only.
 
 ## Licence and source
-- Source: https://github.com/masonmosen/muse-video-prompt-skill (verify at source). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/masonmosen/muse-video-prompt-skill (MIT, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

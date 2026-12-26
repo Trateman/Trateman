@@ -23,13 +23,13 @@ Own/licensed post link or format reference, target platforms.
 Platform-ready original variants with captions.
 
 ## Limits
-Downloads may need platform login; reach claims are unverifiable. Platform rules on reposted content vary.
+Bring-your-own model API keys or paid Popost-hosted models. Commercial licence required to offer as SaaS to others or sell it/derivatives; Popost name/logo/notices may not be removed where shown; internal/client paid work allowed. Downloads may need platform login; reach claims are unverifiable. Platform rules on reposted content vary.
 
 ## Safety
 No cookie/session extraction to download. Only own/licensed material remade; never repost another creator's content as Vincent's. Respect platform terms.
 
 ## Licence and source
-- Source: https://github.com/PopostAI/popost (MIT). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/PopostAI/popost (Apache 2.0 with additional Popost License terms, verified 2026-12-26, not plain MIT). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

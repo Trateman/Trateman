@@ -23,13 +23,13 @@ Public X post/profile URLs or search terms; the question to answer.
 Sourced summary with links, dates and exact wording where it matters.
 
 ## Limits
-Public content only; deleted, protected or login-walled posts are out of reach. X page structure and rate limits change, so results can break or be partial.
+Optional search legs may use API keys (Exa/Keenable) or Tor; third-party fallback services (FxEmbed, Nitter, SearXNG, RSSHub) vary in availability and terms. Public content only; deleted, protected or login-walled posts are out of reach. X page structure and rate limits change, so results can break or be partial.
 
 ## Safety
 No login cookies, session extraction or account automation. Respect X terms and rate limits; stop on any rate-limit or block signal. Never post, like, follow or DM from a read tool.
 
 ## Licence and source
-- Source: https://github.com/Jonnyhlkw/muse-xkit (verify at source). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/Jonnyhlkw/muse-xkit (MIT, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

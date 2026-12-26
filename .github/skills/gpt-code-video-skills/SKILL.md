@@ -23,13 +23,13 @@ Video technique needed, project constraints.
 Audited shortlist; chosen method applied or installed individually.
 
 ## Limits
-Bundle quality and licence vary per item despite the MIT bundle label. Counts drift.
+662 bundled third-party skills need licence checking against the NOTICE file before adaptation. Needs local python3 and ffmpeg/ffprobe if ever run, which requires separate approval. Counts drift.
 
 ## Safety
 Never wholesale-install 662 skills or run bundled scripts. Per-item licence and safety audit first; no paid text copied.
 
 ## Licence and source
-- Source: https://github.com/zhenbai123/GPT-code-video-skills (MIT (bundle)). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/zhenbai123/GPT-code-video-skills (MIT plus NOTICE file, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

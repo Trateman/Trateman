@@ -23,7 +23,7 @@ Research question, platforms, keywords, date range.
 Cross-platform sourced brief with per-channel evidence and gaps.
 
 ## Limits
-Some channels need login cookies; optional search backends need API keys. Coverage and rate limits vary by platform and break often.
+Verified 2026-12-26: many channels require login sessions and the tool copies/reuses local browser login state, with a throwaway account recommended upstream. That route is NOT approved here. Paid cloud version and sponsor ads exist upstream; ignore them. Some channels need login cookies; optional search backends need API keys. Coverage and rate limits vary by platform and break often.
 
 ## Safety
 No cookie/session extraction for any platform. API keys only through secure storage with approval, never in chat or code. Respect each platform's terms; stop on rate limits.

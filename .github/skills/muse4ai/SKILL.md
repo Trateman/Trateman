@@ -23,13 +23,13 @@ Windows PC with Muse signed in, calling tool.
 Local bridge setup notes and verified test call.
 
 ## Limits
-Windows-only; needs Muse signed in on that machine. Not usable from phone or cloud workspace.
+Windows 10/11 tested, Linux/macOS experimental; unsigned installer; uses signed-in Muse session; agent access via 6-digit code or self-created API key; not affiliated with Meta. Needs Muse signed in on that machine. Not usable from phone or cloud workspace.
 
 ## Safety
 Never expose the bridge publicly or share its endpoint/credentials. Any local automation acting as Vincent needs explicit approval and stop conditions.
 
 ## Licence and source
-- Source: https://github.com/andrew-babo/muse4ai (verify at source). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/andrew-babo/muse4ai (MIT, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

@@ -23,13 +23,13 @@ Capability gap and constraints.
 Audited candidate shortlist; adopted skills installed individually with counts updated.
 
 ## Limits
-Catalog counts drift and entries vary wildly in quality and licence. A listing proves nothing about safety or fitness.
+Verified 2026-12-26: README claims 907 originals plus 2,560 curated imports; repo description says 2,384. Sister site promo/referral exists; ignore it. Unofficial, not Meta-affiliated. Catalog counts drift and entries vary wildly in quality and licence. A listing proves nothing about safety or fitness.
 
 ## Safety
 Never wholesale-install the catalog. MIT covers the list itself, not every linked skill. No scripts/hooks/binaries run, no paid text copied.
 
 ## Licence and source
-- Source: https://github.com/aicodedecode/awesome-muse-skills (MIT (catalog)). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/aicodedecode/awesome-muse-skills (MIT for originals; imported skills keep their own licences, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

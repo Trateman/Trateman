@@ -23,7 +23,7 @@ Video concept and style direction.
 Original prompt informed by catalog patterns.
 
 ## Limits
-Counts and examples drift; example outputs may use paid models/accounts. Prompt results are model-dependent.
+Promotes an external pay-as-you-go generation studio; ignore it. Individual prompt provenance/licence not guaranteed by repo MIT licence. Counts and examples drift; example outputs may use paid models/accounts. Prompt results are model-dependent.
 
 ## Safety
 Never buy accounts from sponsor links. Write original prompts; do not copy prompt text wholesale into client deliverables.

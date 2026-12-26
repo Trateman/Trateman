@@ -29,7 +29,7 @@ Each connector needs its own account, API key or OAuth. Catalog inclusion is not
 Never wholesale-connect catalog entries. No API keys in chat/code, no broad scopes, revoke access that is no longer needed.
 
 ## Licence and source
-- Source: https://github.com/Anil-matcha/awesome-muse-connectors (MIT (catalog)). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
+- Source: https://github.com/Anil-matcha/awesome-muse-connectors (MIT; copied skills retain source licence, verified 2026-12-26). Installed 2026-12-26 from Vincent's X post list (iskunzhenbai) as an adapted instructions-only skill. No upstream scripts, hooks, binaries, ZIPs, cookies or code were copied or run; no API keys, accounts or purchases. Verify current licence, pricing and terms at source before client or commercial use; write original material informed by patterns.
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp crisp text with no glow/blur/shadow on text, simple solid backgrounds, correct icons/mockups, avatar where social, responsive layout with no overflow, check everything very well before delivery or upload. Replies avoid em dashes and go straight to the point. Nothing bought, no scripts run, approvals respected.

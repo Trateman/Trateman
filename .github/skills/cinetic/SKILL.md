@@ -23,7 +23,7 @@ Product screens/assets, script beats, brand rules, target platform.
 Rendered promo clip in platform sizes plus storyboard.
 
 ## Limits
-Code-rendered motion suits UI/product clips, not photoreal scenes. Fonts/assets need licences checked.
+Remotion-based local rendering toolchain. Studio sound catalogue recordings carry their own terms/credits. Code-rendered motion suits UI/product clips, not photoreal scenes. Fonts/assets need licences checked.
 
 ## Safety
 Original assets and copy only. No upstream code copied into client work without licence attribution; MIT notice preserved where required.
