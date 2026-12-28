@@ -32,3 +32,5 @@ description: 'motionsites resources Use when relevant to Vincent design, UI/UX, 
 
 ## Vincent standard
 Realistic, world-class, human touch, sharp text, simple solid background, avatar where social, no overflow, QA before delivery, no invented clients/metrics, no em dashes in replies.
+
+- Re-named 2026-12-28 via Dean Perkins list (motionsites.ai); already installed, verified in place, no duplicate.
