@@ -34,3 +34,5 @@ description: 'motionsites resources Use when relevant to Vincent design, UI/UX, 
 Realistic, world-class, human touch, sharp text, simple solid background, avatar where social, no overflow, QA before delivery, no invented clients/metrics, no em dashes in replies.
 
 - Re-named 2026-12-28 via Dean Perkins list (motionsites.ai); already installed, verified in place, no duplicate.
+
+- 2026-12-30: full search catalog installed as motionsites_search_catalog / motionsites-search-catalog (813+790+76+6=1685 slots, placeholders, original recipes). Inventory: workspace/motionsites-search-install-2026-12-30/
